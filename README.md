@@ -15,8 +15,17 @@ on the same framework.
 The repository includes editor and tooling configuration. It doesn't yet include
 a runnable simulation, an analysis notebook, or a Python package.
 
-## Set Up the Editor
+## Set up the editor
 
 To use the included workspace settings, open the repository folder in VS Code
 and install the [recommended extensions](.vscode/extensions.json). The workspace
 uses Ruff to format Python and Oxfmt to format Markdown and TOML.
+
+## AI usage
+
+I use scientific coding for simulations and analyses. Agents write the code. I
+make or confirm the scientific decisions and explain what the code computes, why
+the method fits, and what evidence supports the results. Agents also write
+project scaffolding, which I review.
+
+For more information, see the [agent instructions](AGENTS.md).
